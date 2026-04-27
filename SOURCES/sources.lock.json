@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libcap-2.76.tar.xz",
+      "gost12": "2d736837a9a4a6c75b0099b8f3c343833f52026b2bc758abbd134b8375949766",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libcap-2.76.tar.xz",
+      "remote_url": "https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.76.tar.xz",
+      "sha256": "629da4ab29900d0f7fcc36227073743119925fd711c99a1689bbf5c9b40c8e6f",
+      "size": 199200,
+      "token": "https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.76.tar.xz",
+      "wanted": "libcap-2.76.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libcap",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.76-1",
+    "name": "libcap",
+    "release": "1",
+    "version": "2.76"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libcap.spec",
+    "gost12": "4ec5d0cc1f9c74154c231e8dd5c7fbf999a0b4081707d41d335a1a2b8b22a6a0",
+    "preprocessed_sha256": "69b741a659d677993cbc9a0db77f002e06f7e3728876acab3e4d5c3bac4b438b",
+    "sha256": "fae126eeed604290de4e395f731a631a56fa5bb69bec19226ca5e7d57229c2b8"
+  }
+}

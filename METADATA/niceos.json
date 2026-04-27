@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libcap:libcap:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "libcap = 2.76-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libcap@2.76-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fd8a60710df367d813435331c2085b085cc2c74fa96a93fcbc62a1c696b495df",
+  "metadata_format": 2,
+  "package_dir": "libcap",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libcap.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libcap-2.76.tar.xz",
+        "gost12": "2d736837a9a4a6c75b0099b8f3c343833f52026b2bc758abbd134b8375949766",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libcap-2.76.tar.xz",
+        "remote_url": "https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.76.tar.xz",
+        "sha256": "629da4ab29900d0f7fcc36227073743119925fd711c99a1689bbf5c9b40c8e6f",
+        "size": 199200,
+        "token": "https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.76.tar.xz",
+        "wanted": "libcap-2.76.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.76-1",
+    "gost12": "4ec5d0cc1f9c74154c231e8dd5c7fbf999a0b4081707d41d335a1a2b8b22a6a0",
+    "license": "BSD-3-Clause OR GPL-2.0-only",
+    "name_tag": "libcap",
+    "preprocessed_sha256": "69b741a659d677993cbc9a0db77f002e06f7e3728876acab3e4d5c3bac4b438b",
+    "release": "1",
+    "sha256": "fae126eeed604290de4e395f731a631a56fa5bb69bec19226ca5e7d57229c2b8",
+    "summary": "POSIX capabilities library",
+    "url": "https://sites.google.com/site/fullycapable/",
+    "version": "2.76"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "sites.google.com",
+      "www.kernel.org"
+    ]
+  }
+}

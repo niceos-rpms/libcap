@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sites.google.com/site/fullycapable/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "libcap",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcap"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.76-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fae126eeed604290de4e395f731a631a56fa5bb69bec19226ca5e7d57229c2b8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fd8a60710df367d813435331c2085b085cc2c74fa96a93fcbc62a1c696b495df"
+        }
+      ],
+      "purl": "pkg:rpm/libcap@2.76-1",
+      "type": "library",
+      "version": "2.76-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "629da4ab29900d0f7fcc36227073743119925fd711c99a1689bbf5c9b40c8e6f"
+        }
+      ],
+      "name": "libcap-2.76.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.76.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libcap-2.76.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sites.google.com/site/fullycapable/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause OR GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "libcap",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcap"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.76-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fae126eeed604290de4e395f731a631a56fa5bb69bec19226ca5e7d57229c2b8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fd8a60710df367d813435331c2085b085cc2c74fa96a93fcbc62a1c696b495df"
+        }
+      ],
+      "purl": "pkg:rpm/libcap@2.76-1",
+      "type": "library",
+      "version": "2.76-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
